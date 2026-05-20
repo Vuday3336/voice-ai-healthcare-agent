@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+openai
+redis
+sqlalchemy
+python-dotenv
+langdetect
+websockets
+aiofiles
+python-multipart
+whisper
+soundfile
+pydantic
+elevenlabs

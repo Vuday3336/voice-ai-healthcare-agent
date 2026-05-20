@@ -1,0 +1,7 @@
+{
+    "patient_1": {
+        "preferred_language": "English",
+        "last_doctor": "dermatologist",
+        "last_intent": "book"
+    }
+}
